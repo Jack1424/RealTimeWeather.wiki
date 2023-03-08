@@ -1,3 +1,5 @@
+![header image](https://raw.githubusercontent.com/Jack1424/RealTimeWeather/master/media/4SplitSingleLineCloseColors.png)
+
 # Installation Instructions
 If you need any help installing RealTimeWeather, or are looking for more information, you're in the right place!
 
